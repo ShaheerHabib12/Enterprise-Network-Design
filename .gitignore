@@ -1,0 +1,21 @@
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor/IDE
+.vscode/
+.idea/
+*.swp
+
+# Office temp files
+~$*.docx
+~$*.pptx
+*.tmp
+
+# Packet Tracer autosave/backup files
+*.pkt.bak
+*.pka.bak
+
+# Archives created when zipping the repo for submission
+*.zip
